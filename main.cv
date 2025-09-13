@@ -1,0 +1,19 @@
+PROG main;
+
+SPECIFY a := 5
+SPECIFY b := 5
+SPECIFY c := STR::UNKNOWN
+
+
+ALIAS greet
+WHAT CONTAINS %(some CONTAINS %input) 
+(
+    WRITE(stdin &"")
+    WRITE(stdout &"hi, *(input)*!")
+)
+
+
+ALIAS __START__
+(
+    CALL greet CONTAINS "CV/PL"
+)

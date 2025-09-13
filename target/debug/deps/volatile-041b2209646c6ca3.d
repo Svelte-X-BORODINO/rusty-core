@@ -1,0 +1,10 @@
+C:\Users\katef\Desktop\rusty-core\target\debug\deps\volatile-041b2209646c6ca3.d: C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\lib.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\access.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\mod.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\macros.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\operations.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ref.rs
+
+C:\Users\katef\Desktop\rusty-core\target\debug\deps\libvolatile-041b2209646c6ca3.rmeta: C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\lib.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\access.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\mod.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\macros.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\operations.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ref.rs
+
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\lib.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\access.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\mod.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\macros.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ptr\operations.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\volatile-0.6.1\src\volatile_ref.rs:

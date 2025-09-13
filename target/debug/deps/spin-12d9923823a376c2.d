@@ -1,0 +1,12 @@
+C:\Users\katef\Desktop\rusty-core\target\debug\deps\spin-12d9923823a376c2.d: C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\lib.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\barrier.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\lazy.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\mutex.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\mutex\spin.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\once.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\relax.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\rwlock.rs
+
+C:\Users\katef\Desktop\rusty-core\target\debug\deps\libspin-12d9923823a376c2.rmeta: C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\lib.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\barrier.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\lazy.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\mutex.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\mutex\spin.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\once.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\relax.rs C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\rwlock.rs
+
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\lib.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\barrier.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\lazy.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\mutex.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\mutex\spin.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\once.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\relax.rs:
+C:\Users\katef\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spin-0.10.0\src\rwlock.rs:

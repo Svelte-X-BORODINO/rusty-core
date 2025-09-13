@@ -1,0 +1,9 @@
+[package]
+name = "rusty-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lazy_static = "1.5.0"
+spin = "0.10.0"
+volatile = "4.0"
